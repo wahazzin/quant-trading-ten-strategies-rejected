@@ -1,35 +1,31 @@
 {
- "generated_utc": "2026-12-04 10:47",
+ "generated_utc": "2026-12-05 03:01",
  "accounts": {
   "US": {
-   "equity": 102727.81,
+   "equity": 102887.49,
    "last_equity": 101472.83,
    "cash": 1100.06,
    "positions": [
     {
      "symbol": "LLY",
      "qty": 29.0,
-     "market_value": 41006.0,
-     "unrealized_plpc": 0.10112
+     "market_value": 41307.426,
+     "unrealized_plpc": 0.10921
     },
     {
      "symbol": "WMT",
      "qty": 315.0,
-     "market_value": 40247.55,
-     "unrealized_plpc": 0.02842
+     "market_value": 40005.0,
+     "unrealized_plpc": 0.02222
     },
     {
      "symbol": "XOM",
      "qty": 126.0,
-     "market_value": 20374.2,
-     "unrealized_plpc": -0.0062
+     "market_value": 20475.0,
+     "unrealized_plpc": -0.00128
     }
    ],
    "equity_history": [
-    [
-     1788480000,
-     99487.07
-    ],
     [
      1788566400,
      99487.07
@@ -285,28 +281,24 @@
    ]
   },
   "SE": {
-   "equity": 98233.38,
+   "equity": 97871.66,
    "last_equity": 97577.48,
    "cash": 19780.14,
    "positions": [
     {
      "symbol": "AZN",
      "qty": 208.0,
-     "market_value": 39218.4,
-     "unrealized_plpc": 0.0302
+     "market_value": 39339.04,
+     "unrealized_plpc": 0.03336
     },
     {
      "symbol": "SPOT",
      "qty": 62.0,
-     "market_value": 39234.84,
-     "unrealized_plpc": 0.13657
+     "market_value": 38752.48,
+     "unrealized_plpc": 0.12259
     }
    ],
    "equity_history": [
-    [
-     1788480000,
-     100000.0
-    ],
     [
      1788566400,
      100000.0
@@ -563,10 +555,6 @@
   }
  },
  "spy": [
-  [
-   "2026-08-31",
-   766.87
-  ],
   [
    "2026-09-01",
    761.63
@@ -830,6 +818,10 @@
   [
    "2026-12-03",
    739.03
+  ],
+  [
+   "2026-12-04",
+   728.16
   ]
  ]
 }
