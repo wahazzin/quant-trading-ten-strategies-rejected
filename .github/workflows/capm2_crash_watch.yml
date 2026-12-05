@@ -47,5 +47,5 @@ jobs:
             [ $rc -ne 0 ] && exit $rc
             # stop when the market is closed (the script says so for both accounts) or after the 6th check
             echo "$out" | grep -q "Market closed" && break
-            [ $i -lt 6 ] && sleep 3600
+            if [ $i -lt 6 ]; then sleep 3600; fi   # (a bare `[ ] &&` as last command made 6-check runs exit 1, fixed 2026-12-05)
           done
