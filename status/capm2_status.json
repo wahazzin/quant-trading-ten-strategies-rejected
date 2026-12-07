@@ -1,35 +1,31 @@
 {
- "generated_utc": "2026-12-05 03:01",
+ "generated_utc": "2026-12-07 19:55",
  "accounts": {
   "US": {
-   "equity": 102887.49,
-   "last_equity": 101472.83,
-   "cash": 1100.06,
+   "equity": 102316.53,
+   "last_equity": 102777.29,
+   "cash": 495.73,
    "positions": [
     {
      "symbol": "LLY",
      "qty": 29.0,
-     "market_value": 41307.426,
-     "unrealized_plpc": 0.10921
+     "market_value": 41138.385,
+     "unrealized_plpc": 0.10467
     },
     {
      "symbol": "WMT",
-     "qty": 315.0,
-     "market_value": 40005.0,
-     "unrealized_plpc": 0.02222
+     "qty": 321.0,
+     "market_value": 40393.035,
+     "unrealized_plpc": 0.01228
     },
     {
      "symbol": "XOM",
-     "qty": 126.0,
-     "market_value": 20475.0,
-     "unrealized_plpc": -0.00128
+     "qty": 125.0,
+     "market_value": 20289.375,
+     "unrealized_plpc": -0.00242
     }
    ],
    "equity_history": [
-    [
-     1788566400,
-     99487.07
-    ],
     [
      1788912000,
      99487.07
@@ -277,32 +273,32 @@
     [
      1796346000,
      101472.83
+    ],
+    [
+     1796432400,
+     102777.29
     ]
    ]
   },
   "SE": {
-   "equity": 97871.66,
-   "last_equity": 97577.48,
-   "cash": 19780.14,
+   "equity": 98862.55,
+   "last_equity": 98211.42,
+   "cash": 20233.96,
    "positions": [
     {
      "symbol": "AZN",
-     "qty": 208.0,
-     "market_value": 39339.04,
-     "unrealized_plpc": 0.03336
+     "qty": 209.0,
+     "market_value": 39484.28,
+     "unrealized_plpc": 0.03206
     },
     {
      "symbol": "SPOT",
-     "qty": 62.0,
-     "market_value": 38752.48,
-     "unrealized_plpc": 0.12259
+     "qty": 61.0,
+     "market_value": 39144.31,
+     "unrealized_plpc": 0.15253
     }
    ],
    "equity_history": [
-    [
-     1788566400,
-     100000.0
-    ],
     [
      1788912000,
      100000.0
@@ -550,19 +546,15 @@
     [
      1796346000,
      97577.48
+    ],
+    [
+     1796432400,
+     98211.42
     ]
    ]
   }
  },
  "spy": [
-  [
-   "2026-09-01",
-   761.63
-  ],
-  [
-   "2026-09-02",
-   765.13
-  ],
   [
    "2026-09-03",
    773.115
@@ -822,6 +814,10 @@
   [
    "2026-12-04",
    728.16
+  ],
+  [
+   "2026-12-07",
+   719.57
   ]
  ]
 }
