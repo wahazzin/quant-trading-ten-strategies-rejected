@@ -1,35 +1,31 @@
 {
- "generated_utc": "2026-12-09 06:04",
+ "generated_utc": "2026-12-10 09:56",
  "accounts": {
   "US": {
-   "equity": 102686.69,
-   "last_equity": 102548.24,
+   "equity": 102118.34,
+   "last_equity": 102249.09,
    "cash": 495.71,
    "positions": [
     {
      "symbol": "LLY",
      "qty": 29.0,
-     "market_value": 41299.77,
-     "unrealized_plpc": 0.10901
+     "market_value": 40813.73,
+     "unrealized_plpc": 0.09595
     },
     {
      "symbol": "WMT",
      "qty": 321.0,
-     "market_value": 40548.72,
-     "unrealized_plpc": 0.01618
+     "market_value": 40413.9,
+     "unrealized_plpc": 0.0128
     },
     {
      "symbol": "XOM",
      "qty": 125.0,
-     "market_value": 20342.4875,
-     "unrealized_plpc": 0.00022
+     "market_value": 20395.0,
+     "unrealized_plpc": 0.0028
     }
    ],
    "equity_history": [
-    [
-     1788912000,
-     99487.07
-    ],
     [
      1788998400,
      99246.52
@@ -281,32 +277,36 @@
     [
      1796691600,
      102548.24
+    ],
+    [
+     1796778000,
+     102682.62
+    ],
+    [
+     1796864400,
+     102249.09
     ]
    ]
   },
   "SE": {
-   "equity": 98990.99,
-   "last_equity": 98813.23,
+   "equity": 99039.76,
+   "last_equity": 99172.03,
    "cash": 20233.93,
    "positions": [
     {
      "symbol": "AZN",
      "qty": 209.0,
-     "market_value": 39325.44,
-     "unrealized_plpc": 0.02791
+     "market_value": 39369.33,
+     "unrealized_plpc": 0.02906
     },
     {
      "symbol": "SPOT",
      "qty": 61.0,
-     "market_value": 39431.62,
-     "unrealized_plpc": 0.16099
+     "market_value": 39436.5,
+     "unrealized_plpc": 0.16114
     }
    ],
    "equity_history": [
-    [
-     1788912000,
-     100000.0
-    ],
     [
      1788998400,
      97406.63
@@ -558,6 +558,14 @@
     [
      1796691600,
      98813.23
+    ],
+    [
+     1796778000,
+     98990.99
+    ],
+    [
+     1796864400,
+     99172.03
     ]
    ]
   }
@@ -822,6 +830,10 @@
   [
    "2026-12-08",
    724.57
+  ],
+  [
+   "2026-12-09",
+   724.61
   ]
  ]
 }
