@@ -1,11 +1,11 @@
-# CAPM2 status (2026-12-12 11:27 UTC) — read-only snapshot
+# CAPM2 status (2026-12-15 02:12 UTC) — read-only snapshot
 
 ## US account
-- Equity 99,292.72 · cash 495.71 · 7d -3.39% · 30d -4.05% · drawdown from peak -6.71%
-- Positions: LLY 39,871 (+7.1%), WMT 39,859 (-0.1%), XOM 19,068 (-6.2%)
+- Equity 97,851.14 · cash 1,273.25 · 7d -4.79% · 30d -5.45% · drawdown from peak -8.07%
+- Positions: AVGO 19,217 (-3.6%), LLY 38,219 (+6.3%), WMT 39,141 (-1.3%)
 
 ## SE account
-- Equity 97,505.09 · cash 20,233.93 · 7d -0.72% · 30d +1.06% · drawdown from peak -1.68%
-- Positions: AZN 38,600 (+0.9%), SPOT 38,671 (+13.9%)
+- Equity 95,802.15 · cash 19,685.65 · 7d -2.45% · 30d -0.70% · drawdown from peak -3.40%
+- Positions: AZN 38,266 (-1.4%), SPOT 37,850 (+11.4%)
 
-SPY (IEX closes): 7d -3.13% · 30d -7.17%
+SPY (IEX closes): 7d -3.29% · 30d -5.76%
