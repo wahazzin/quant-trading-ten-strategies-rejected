@@ -43,6 +43,41 @@ IMPACT_MAP = {
 }
 
 
+EXPORT_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+EXPORT_IMPACT = {"High": "high", "Medium": "medium", "Low": "low", "Holiday": "non-economic"}
+
+
+def fetch_export_events():
+    """Fallback (added 2026-12-22): ForexFactory's own published weekly calendar export (JSON). Used only when the
+    calendar page refuses us -- since 2026-12-03 it answers 403 to GitHub's servers. We do NOT try to get around
+    that block. The export has the same events, times and impact levels but NO 'actual' value and no event id,
+    so the id is a stable hash of (date/time, currency, title) prefixed 'x:', and source='export'."""
+    import hashlib
+    resp = requests.get(EXPORT_URL, headers={"User-Agent": USER_AGENT}, timeout=20)
+    resp.raise_for_status()
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    out = []
+    for e in resp.json():
+        title = (e.get("title") or "").strip()
+        if not title or not e.get("date"):
+            continue
+        dt = datetime.fromisoformat(e["date"])                    # carries its own UTC offset (ForexFactory's time zone)
+        out.append({
+            "event_id": "x:" + hashlib.sha1(f"{e['date']}|{e.get('country')}|{title}".encode()).hexdigest()[:16],
+            "date": dt.date().isoformat(),
+            "time": dt.strftime("%I:%M%p").lstrip("0").lower(),
+            "currency": e.get("country") or "",
+            "impact": EXPORT_IMPACT.get(e.get("impact"), "unknown"),
+            "title": title,
+            "actual": "",
+            "forecast": e.get("forecast") or "",
+            "previous": e.get("previous") or "",
+            "scraped_at_utc": now,
+            "source": "export",
+        })
+    return out
+
+
 def fetch_calendar_html():
     resp = requests.get(CALENDAR_URL, headers={"User-Agent": USER_AGENT}, timeout=20)
     resp.raise_for_status()
@@ -162,8 +197,13 @@ if __name__ == "__main__":
     print("FOREXFACTORY CALENDAR MONITOR (Phase 6e -- LOG ONLY, no trading)")
     print("=" * 96)
 
-    html = fetch_calendar_html()
-    events = parse_events(html)
+    try:
+        events = parse_events(fetch_calendar_html())
+        for e in events:
+            e["source"] = "page"
+    except requests.exceptions.HTTPError as err:
+        print(f"Calendar page refused ({err}); using ForexFactory's weekly export instead (no 'actual' values).")
+        events = fetch_export_events()
     print(f"Parsed {len(events)} events from this scrape.")
 
     if events:

@@ -865,3 +865,11 @@ a status line before RUN/CHAIN, and the workflow matched the whole output, so a 
 rebalanced and the 11-24 chain link (01:53 → 07:11 UTC) ended without re-dispatching. Monday 11-23's slots all started
 after the close again (21:40, 22:13, 23:45 UTC). With this fix the queued Tuesday run waits for the open and
 catches up (gate rule: Tuesday catch-up when Monday never rebalanced). Workflow-only change.
+
+**Phase 6e data-source fallback (2026-12-22).** Since 2026-12-03 forexfactory.com/calendar answers HTTP 403 to
+GitHub's servers, so every daily run failed and ~20 days were not logged. We don't try to get around that block
+(no browser spoofing, per this entry's good-citizen rule). Instead, when the page refuses, the monitor reads
+ForexFactory's own published weekly export (`nfs.faireconomy.media/ff_calendar_thisweek.json`): same events,
+times, currency and impact, but **no `actual` value and no event id** (id = stable hash, prefixed `x:`). Every row
+now has `source` = `page` or `export`. Days 2026-12-03 → 12-21 are a permanent gap except for whatever the current
+week's export still lists. No hypothesis exists yet for this log, so nothing is being re-fitted. Test added.
