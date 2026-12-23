@@ -1323,54 +1323,55 @@ event_id,date,time,currency,impact,title,actual,forecast,previous,scraped_at_utc
 149860,2026-12-04,9:00am,CAD,low,Ivey PMI,,57.5,58.3,2026-12-02T01:40:32+00:00,
 148581,2026-12-04,9:00am,USD,medium,Prelim UoM Consumer Sentiment,,53.4,51.5,2026-12-02T01:40:32+00:00,
 148593,2026-12-04,9:00am,USD,medium,Prelim UoM Inflation Expectations,,,3.7%,2026-12-02T01:40:32+00:00,
-x:45037f68483d0e99,2026-12-20,7:30pm,AUD,low,Private Sector Credit m/m,,0.4%,0.4%,2026-12-22T23:36:54+00:00,export
-x:71745259f397f239,2026-12-20,8:00pm,CNY,low,1-y Loan Prime Rate,,3.00%,3.00%,2026-12-22T23:36:54+00:00,export
-x:d4dafd13b5e393c6,2026-12-20,8:00pm,CNY,low,5-y Loan Prime Rate,,3.50%,3.50%,2026-12-22T23:36:54+00:00,export
-x:ee633d8aac3b7079,2026-12-20,9:00pm,NZD,low,Credit Card Spending y/y,,,5.0%,2026-12-22T23:36:54+00:00,export
-x:ddb289a5ec1e1f0d,2026-12-21,10:00am,EUR,low,Consumer Confidence,,-17,-17,2026-12-22T23:36:54+00:00,export
-x:f26e825848335fb0,2026-12-21,6:00am,EUR,low,German Buba Monthly Report,,,,2026-12-22T23:36:54+00:00,export
-x:91016611aeb67af3,2026-12-21,6:00am,GBP,low,CBI Realized Sales,,8,9,2026-12-22T23:36:54+00:00,export
-x:7285b203c122932f,2026-12-21,7:30pm,AUD,low,Monetary Policy Meeting Minutes,,,,2026-12-22T23:36:54+00:00,export
-x:83f19e6448c13503,2026-12-22,10:00am,USD,medium,CB Consumer Confidence,,101.6,103.3,2026-12-22T23:36:54+00:00,export
-x:0d3c97d782928855,2026-12-22,10:00am,USD,low,Richmond Manufacturing Index,,4,3,2026-12-22T23:36:54+00:00,export
-x:713d554cef54f2f1,2026-12-22,12:00am,JPY,low,BOJ Core CPI y/y,,,2.3%,2026-12-22T23:36:54+00:00,export
-x:83c7315acf230548,2026-12-22,2:00am,GBP,low,Current Account,,-20.1B,-19.9B,2026-12-22T23:36:54+00:00,export
-x:68930a8b04fe1ee7,2026-12-22,2:00am,GBP,low,Final GDP q/q,,0.7%,0.7%,2026-12-22T23:36:54+00:00,export
-x:45caed69948c0e72,2026-12-22,2:00am,GBP,low,Public Sector Net Borrowing,,10.9B,17.0B,2026-12-22T23:36:54+00:00,export
-x:2cb1bffab6a7bdc3,2026-12-22,2:00am,GBP,low,Revised Business Investment q/q,,0.4%,0.4%,2026-12-22T23:36:54+00:00,export
-x:253d4df5ba41e2c2,2026-12-22,4:30pm,USD,low,API Weekly Statistical Bulletin,,,,2026-12-22T23:36:54+00:00,export
-x:001520eb31df0f73,2026-12-22,6:50pm,JPY,low,Monetary Policy Meeting Minutes,,,,2026-12-22T23:36:54+00:00,export
-x:1031c66b1fd79192,2026-12-22,8:15am,USD,low,ADP Weekly Employment Change,,,1.3K,2026-12-22T23:36:54+00:00,export
-x:a9f98249e6e90dc8,2026-12-22,8:30am,CAD,low,NHPI m/m,,-0.1%,-0.2%,2026-12-22T23:36:54+00:00,export
-x:0853d526d7c76314,2026-12-22,9:00am,CNY,low,CB Leading Index m/m,,,-0.3%,2026-12-22T23:36:54+00:00,export
-x:ba0d12b4f82a7d51,2026-12-23,10:00am,USD,low,New Home Sales,,655K,701K,2026-12-22T23:36:54+00:00,export
-x:d901a78de7993423,2026-12-23,10:30am,USD,low,Crude Oil Inventories,,-0.9M,-2.1M,2026-12-22T23:36:54+00:00,export
-x:707b67e14c1efc6d,2026-12-23,12:00pm,USD,low,Natural Gas Storage,,-100B,-55B,2026-12-22T23:36:54+00:00,export
-x:553a18a964efd607,2026-12-23,1:30pm,CAD,low,BOC Summary of Deliberations,,,,2026-12-22T23:36:54+00:00,export
-x:763e72899aa482db,2026-12-23,2:00am,EUR,low,German Import Prices m/m,,-0.4%,1.8%,2026-12-22T23:36:54+00:00,export
+x:45037f68483d0e99,2026-12-20,7:30pm,AUD,low,Private Sector Credit m/m,,0.4%,0.4%,2026-12-23T13:21:25+00:00,export
+x:71745259f397f239,2026-12-20,8:00pm,CNY,low,1-y Loan Prime Rate,,3.00%,3.00%,2026-12-23T13:21:25+00:00,export
+x:d4dafd13b5e393c6,2026-12-20,8:00pm,CNY,low,5-y Loan Prime Rate,,3.50%,3.50%,2026-12-23T13:21:25+00:00,export
+x:ee633d8aac3b7079,2026-12-20,9:00pm,NZD,low,Credit Card Spending y/y,,,5.0%,2026-12-23T13:21:25+00:00,export
+x:ddb289a5ec1e1f0d,2026-12-21,10:00am,EUR,low,Consumer Confidence,,-17,-17,2026-12-23T13:21:25+00:00,export
+x:f26e825848335fb0,2026-12-21,6:00am,EUR,low,German Buba Monthly Report,,,,2026-12-23T13:21:25+00:00,export
+x:91016611aeb67af3,2026-12-21,6:00am,GBP,low,CBI Realized Sales,,8,9,2026-12-23T13:21:25+00:00,export
+x:7285b203c122932f,2026-12-21,7:30pm,AUD,low,Monetary Policy Meeting Minutes,,,,2026-12-23T13:21:25+00:00,export
+x:83f19e6448c13503,2026-12-22,10:00am,USD,medium,CB Consumer Confidence,,101.6,103.3,2026-12-23T13:21:25+00:00,export
+x:0d3c97d782928855,2026-12-22,10:00am,USD,low,Richmond Manufacturing Index,,4,3,2026-12-23T13:21:25+00:00,export
+x:713d554cef54f2f1,2026-12-22,12:00am,JPY,low,BOJ Core CPI y/y,,,2.3%,2026-12-23T13:21:25+00:00,export
+x:83c7315acf230548,2026-12-22,2:00am,GBP,low,Current Account,,-20.1B,-19.9B,2026-12-23T13:21:25+00:00,export
+x:68930a8b04fe1ee7,2026-12-22,2:00am,GBP,low,Final GDP q/q,,0.7%,0.7%,2026-12-23T13:21:25+00:00,export
+x:45caed69948c0e72,2026-12-22,2:00am,GBP,low,Public Sector Net Borrowing,,10.9B,17.0B,2026-12-23T13:21:25+00:00,export
+x:2cb1bffab6a7bdc3,2026-12-22,2:00am,GBP,low,Revised Business Investment q/q,,0.4%,0.4%,2026-12-23T13:21:25+00:00,export
+x:253d4df5ba41e2c2,2026-12-22,4:30pm,USD,low,API Weekly Statistical Bulletin,,,,2026-12-23T13:21:25+00:00,export
+x:001520eb31df0f73,2026-12-22,6:50pm,JPY,low,Monetary Policy Meeting Minutes,,,,2026-12-23T13:21:25+00:00,export
+x:1031c66b1fd79192,2026-12-22,8:15am,USD,low,ADP Weekly Employment Change,,,1.3K,2026-12-23T13:21:25+00:00,export
+x:a9f98249e6e90dc8,2026-12-22,8:30am,CAD,low,NHPI m/m,,-0.1%,-0.2%,2026-12-23T13:21:25+00:00,export
+x:0853d526d7c76314,2026-12-22,9:00am,CNY,low,CB Leading Index m/m,,,-0.3%,2026-12-23T13:21:25+00:00,export
+x:ba0d12b4f82a7d51,2026-12-23,10:00am,USD,low,New Home Sales,,655K,701K,2026-12-23T13:21:25+00:00,export
+x:d901a78de7993423,2026-12-23,10:30am,USD,low,Crude Oil Inventories,,-0.9M,-2.1M,2026-12-23T13:21:25+00:00,export
+x:707b67e14c1efc6d,2026-12-23,12:00pm,USD,low,Natural Gas Storage,,-100B,-55B,2026-12-23T13:21:25+00:00,export
+x:553a18a964efd607,2026-12-23,1:30pm,CAD,low,BOC Summary of Deliberations,,,,2026-12-23T13:21:25+00:00,export
+x:763e72899aa482db,2026-12-23,2:00am,EUR,low,German Import Prices m/m,,-0.4%,1.8%,2026-12-23T13:21:25+00:00,export
 x:20fe016b63775aeb,2026-12-23,2:02am,CNY,low,Foreign Direct Investment ytd/y,,,-2.4%,2026-12-22T23:36:54+00:00,export
-x:231aebbe0b8d59f8,2026-12-23,4:00am,CHF,low,UBS Economic Expectations,,,2.3,2026-12-22T23:36:54+00:00,export
-x:4b8619d5f67cf5c1,2026-12-23,6:50pm,JPY,low,SPPI y/y,,4.0%,4.2%,2026-12-22T23:36:54+00:00,export
-x:30cfa65801b9d94f,2026-12-23,8:05pm,JPY,high,BOJ Gov Ueda Speaks,,,,2026-12-22T23:36:54+00:00,export
-x:f76cce8e685136cd,2026-12-23,8:30am,CAD,high,GDP m/m,,0.2%,-0.3%,2026-12-22T23:36:54+00:00,export
-x:8eb1e8f2a801b355,2026-12-23,8:30am,USD,high,Core PCE Price Index m/m,,0.2%,0.3%,2026-12-22T23:36:54+00:00,export
-x:20098cb0f2a504e3,2026-12-23,8:30am,USD,high,Final GDP q/q,,4.3%,4.3%,2026-12-22T23:36:54+00:00,export
-x:37e39cd843f02bda,2026-12-23,8:30am,USD,medium,Final GDP Price Index q/q,,1.9%,1.9%,2026-12-22T23:36:54+00:00,export
-x:568e7378447e41e0,2026-12-23,8:30am,USD,low,Core Durable Goods Orders m/m,,0.4%,0.5%,2026-12-22T23:36:54+00:00,export
-x:30e37ea55718bb0f,2026-12-23,8:30am,USD,low,Durable Goods Orders m/m,,-0.7%,0.2%,2026-12-22T23:36:54+00:00,export
-x:45a9eb272779677b,2026-12-23,8:30am,USD,low,Personal Income m/m,,0.3%,0.7%,2026-12-22T23:36:54+00:00,export
-x:38c7a157d35debbe,2026-12-23,8:30am,USD,low,Personal Spending m/m,,0.3%,0.3%,2026-12-22T23:36:54+00:00,export
-x:b790aaffade6a73c,2026-12-24,2:02am,EUR,non-economic,German Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:2bcf0e8a13d7cbb7,2026-12-24,3:00pm,NZD,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:f3307be2b1e64599,2026-12-24,4:00pm,AUD,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:027ab52a711d29a1,2026-12-24,6:30pm,JPY,medium,Tokyo Core CPI y/y,,3.2%,2.9%,2026-12-22T23:36:54+00:00,export
-x:a74a63f8ff32cd4f,2026-12-24,6:30pm,JPY,low,Unemployment Rate,,2.4%,2.4%,2026-12-22T23:36:54+00:00,export
-x:91181f586f83966a,2026-12-24,8:30am,USD,low,Unemployment Claims,,190K,181K,2026-12-22T23:36:54+00:00,export
-x:fea5932745cbf404,2026-12-25,12:00am,JPY,low,Housing Starts y/y,,0.5%,-10.0%,2026-12-22T23:36:54+00:00,export
-x:8ba544c16573de36,2026-12-25,2:00am,CHF,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:48f56b7d511fe1a4,2026-12-25,2:01am,EUR,non-economic,French Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:28b932049caf28bc,2026-12-25,2:02am,EUR,non-economic,German Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:c5568cc6b45c32e3,2026-12-25,2:03am,EUR,non-economic,Italian Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:79a0fb0084e9fee4,2026-12-25,3:00am,GBP,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:25037383f5636adc,2026-12-25,8:00am,CAD,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
-x:7af437a832e51fca,2026-12-25,8:00am,USD,non-economic,Bank Holiday,,,,2026-12-22T23:36:54+00:00,export
+x:231aebbe0b8d59f8,2026-12-23,4:00am,CHF,low,UBS Economic Expectations,,,2.3,2026-12-23T13:21:25+00:00,export
+x:4b8619d5f67cf5c1,2026-12-23,6:50pm,JPY,low,SPPI y/y,,4.0%,4.2%,2026-12-23T13:21:25+00:00,export
+x:30cfa65801b9d94f,2026-12-23,8:05pm,JPY,high,BOJ Gov Ueda Speaks,,,,2026-12-23T13:21:25+00:00,export
+x:f76cce8e685136cd,2026-12-23,8:30am,CAD,high,GDP m/m,,0.2%,-0.3%,2026-12-23T13:21:25+00:00,export
+x:8eb1e8f2a801b355,2026-12-23,8:30am,USD,high,Core PCE Price Index m/m,,0.2%,0.3%,2026-12-23T13:21:25+00:00,export
+x:20098cb0f2a504e3,2026-12-23,8:30am,USD,high,Final GDP q/q,,4.3%,4.3%,2026-12-23T13:21:25+00:00,export
+x:37e39cd843f02bda,2026-12-23,8:30am,USD,medium,Final GDP Price Index q/q,,1.9%,1.9%,2026-12-23T13:21:25+00:00,export
+x:568e7378447e41e0,2026-12-23,8:30am,USD,low,Core Durable Goods Orders m/m,,0.4%,0.5%,2026-12-23T13:21:25+00:00,export
+x:30e37ea55718bb0f,2026-12-23,8:30am,USD,low,Durable Goods Orders m/m,,-0.7%,0.2%,2026-12-23T13:21:25+00:00,export
+x:45a9eb272779677b,2026-12-23,8:30am,USD,low,Personal Income m/m,,0.3%,0.7%,2026-12-23T13:21:25+00:00,export
+x:38c7a157d35debbe,2026-12-23,8:30am,USD,low,Personal Spending m/m,,0.3%,0.3%,2026-12-23T13:21:25+00:00,export
+x:0d81863cac074df8,2026-12-24,2:02am,CNY,low,Foreign Direct Investment ytd/y,,,-2.4%,2026-12-23T13:21:25+00:00,export
+x:b790aaffade6a73c,2026-12-24,2:02am,EUR,non-economic,German Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:2bcf0e8a13d7cbb7,2026-12-24,3:00pm,NZD,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:f3307be2b1e64599,2026-12-24,4:00pm,AUD,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:027ab52a711d29a1,2026-12-24,6:30pm,JPY,medium,Tokyo Core CPI y/y,,3.2%,2.9%,2026-12-23T13:21:25+00:00,export
+x:a74a63f8ff32cd4f,2026-12-24,6:30pm,JPY,low,Unemployment Rate,,2.4%,2.4%,2026-12-23T13:21:25+00:00,export
+x:91181f586f83966a,2026-12-24,8:30am,USD,low,Unemployment Claims,,190K,181K,2026-12-23T13:21:25+00:00,export
+x:fea5932745cbf404,2026-12-25,12:00am,JPY,low,Housing Starts y/y,,0.5%,-10.0%,2026-12-23T13:21:25+00:00,export
+x:8ba544c16573de36,2026-12-25,2:00am,CHF,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:48f56b7d511fe1a4,2026-12-25,2:01am,EUR,non-economic,French Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:28b932049caf28bc,2026-12-25,2:02am,EUR,non-economic,German Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:c5568cc6b45c32e3,2026-12-25,2:03am,EUR,non-economic,Italian Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:79a0fb0084e9fee4,2026-12-25,3:00am,GBP,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:25037383f5636adc,2026-12-25,8:00am,CAD,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
+x:7af437a832e51fca,2026-12-25,8:00am,USD,non-economic,Bank Holiday,,,,2026-12-23T13:21:25+00:00,export
