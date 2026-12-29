@@ -2,7 +2,7 @@
 
 Started 2026-10-08. Pre-registered in RESEARCH_LOG.md. Interim numbers are informational only.
 
-- **US**: shadow 101,003.70 (-1.22%) vs real CAPM2 100,594.78 (-1.62%) since start; shadow holds AVGO, LLY, WMT, XOM
-- **SE**: shadow 94,703.98 (+9.81%) vs real CAPM2 95,451.11 (+10.67%) since start; shadow holds AZN, SPOT
+- **US**: shadow 101,226.50 (-1.00%) vs real CAPM2 100,880.99 (-1.34%) since start; shadow holds AVGO, LLY, WMT, XOM
+- **SE**: shadow 94,515.71 (+9.59%) vs real CAPM2 95,317.52 (+10.52%) since start; shadow holds ERIC, SPOT
 
 Stops fired: 0

@@ -1,34 +1,34 @@
 {
- "generated_utc": "2026-12-28 16:58",
+ "generated_utc": "2026-12-29 03:57",
  "accounts": {
   "US": {
-   "equity": 100580.28,
+   "equity": 100928.65,
    "last_equity": 100606.62,
    "cash": 938.75,
    "positions": [
     {
      "symbol": "AVGO",
      "qty": 77.0,
-     "market_value": 30651.39,
-     "unrealized_plpc": 0.07043
+     "market_value": 31265.85,
+     "unrealized_plpc": 0.09189
     },
     {
      "symbol": "LLY",
      "qty": 23.0,
-     "market_value": 31037.12,
-     "unrealized_plpc": 0.05084
+     "market_value": 30943.05,
+     "unrealized_plpc": 0.04766
     },
     {
      "symbol": "WMT",
      "qty": 280.0,
-     "market_value": 34893.6,
-     "unrealized_plpc": -0.00423
+     "market_value": 34714.4,
+     "unrealized_plpc": -0.00934
     },
     {
      "symbol": "XOM",
      "qty": 19.0,
-     "market_value": 3059.4199,
-     "unrealized_plpc": 0.04152
+     "market_value": 3066.6,
+     "unrealized_plpc": 0.04396
     }
    ],
    "equity_history": [
@@ -287,21 +287,21 @@
    ]
   },
   "SE": {
-   "equity": 95194.26,
+   "equity": 95354.47,
    "last_equity": 95455.85,
    "cash": 19368.99,
    "positions": [
     {
      "symbol": "ERIC",
      "qty": 3573.0,
-     "market_value": 38123.91,
-     "unrealized_plpc": 0.0
+     "market_value": 38195.37,
+     "unrealized_plpc": 0.00187
     },
     {
      "symbol": "SPOT",
      "qty": 61.0,
-     "market_value": 37701.355,
-     "unrealized_plpc": 0.11005
+     "market_value": 37790.11,
+     "unrealized_plpc": 0.11266
     }
    ],
    "equity_history": [
@@ -562,10 +562,6 @@
  },
  "spy": [
   [
-   "2026-09-24",
-   767.29
-  ],
-  [
    "2026-09-25",
    771.35
   ],
@@ -823,7 +819,7 @@
   ],
   [
    "2026-12-28",
-   737.465
+   738.63
   ]
  ]
 }
