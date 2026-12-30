@@ -1,41 +1,37 @@
 {
- "generated_utc": "2026-12-29 03:57",
+ "generated_utc": "2026-12-30 02:09",
  "accounts": {
   "US": {
-   "equity": 100928.65,
-   "last_equity": 100606.62,
-   "cash": 938.75,
+   "equity": 100809.13,
+   "last_equity": 100898.43,
+   "cash": 938.67,
    "positions": [
     {
      "symbol": "AVGO",
      "qty": 77.0,
-     "market_value": 31265.85,
-     "unrealized_plpc": 0.09189
+     "market_value": 30735.32,
+     "unrealized_plpc": 0.07336
     },
     {
      "symbol": "LLY",
      "qty": 23.0,
-     "market_value": 30943.05,
-     "unrealized_plpc": 0.04766
+     "market_value": 31088.87,
+     "unrealized_plpc": 0.0526
     },
     {
      "symbol": "WMT",
      "qty": 280.0,
-     "market_value": 34714.4,
-     "unrealized_plpc": -0.00934
+     "market_value": 34946.8,
+     "unrealized_plpc": -0.00271
     },
     {
      "symbol": "XOM",
      "qty": 19.0,
-     "market_value": 3066.6,
-     "unrealized_plpc": 0.04396
+     "market_value": 3099.47,
+     "unrealized_plpc": 0.05517
     }
    ],
    "equity_history": [
-    [
-     1790640000,
-     100107.0
-    ],
     [
      1790726400,
      99494.97
@@ -283,32 +279,32 @@
     [
      1798149600,
      100606.62
+    ],
+    [
+     1798506000,
+     100898.43
     ]
    ]
   },
   "SE": {
-   "equity": 95354.47,
-   "last_equity": 95455.85,
-   "cash": 19368.99,
+   "equity": 95517.22,
+   "last_equity": 95353.66,
+   "cash": 19368.18,
    "positions": [
     {
      "symbol": "ERIC",
      "qty": 3573.0,
-     "market_value": 38195.37,
-     "unrealized_plpc": 0.00187
+     "market_value": 38016.72,
+     "unrealized_plpc": -0.00281
     },
     {
      "symbol": "SPOT",
      "qty": 61.0,
-     "market_value": 37790.11,
-     "unrealized_plpc": 0.11266
+     "market_value": 38132.32,
+     "unrealized_plpc": 0.12274
     }
    ],
    "equity_history": [
-    [
-     1790640000,
-     90892.4
-    ],
     [
      1790726400,
      89112.39
@@ -556,15 +552,15 @@
     [
      1798149600,
      95455.85
+    ],
+    [
+     1798506000,
+     95353.66
     ]
    ]
   }
  },
  "spy": [
-  [
-   "2026-09-25",
-   771.35
-  ],
   [
    "2026-09-28",
    765.49
@@ -820,6 +816,10 @@
   [
    "2026-12-28",
    738.63
+  ],
+  [
+   "2026-12-29",
+   736.21
   ]
  ]
 }
