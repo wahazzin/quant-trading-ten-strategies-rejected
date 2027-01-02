@@ -1,34 +1,34 @@
 {
- "generated_utc": "2027-01-01 02:04",
+ "generated_utc": "2027-01-02 02:10",
  "accounts": {
   "US": {
-   "equity": 98857.03,
-   "last_equity": 99653.94,
+   "equity": 98850.58,
+   "last_equity": 98850.58,
    "cash": 938.67,
    "positions": [
     {
      "symbol": "AVGO",
      "qty": 77.0,
-     "market_value": 29804.5902,
-     "unrealized_plpc": 0.04086
+     "market_value": 29787.45,
+     "unrealized_plpc": 0.04026
     },
     {
      "symbol": "LLY",
      "qty": 23.0,
-     "market_value": 30515.25,
-     "unrealized_plpc": 0.03317
+     "market_value": 30514.79,
+     "unrealized_plpc": 0.03316
     },
     {
      "symbol": "WMT",
      "qty": 280.0,
-     "market_value": 34484.8,
-     "unrealized_plpc": -0.0159
+     "market_value": 34498.8,
+     "unrealized_plpc": -0.0155
     },
     {
      "symbol": "XOM",
      "qty": 19.0,
-     "market_value": 3113.72,
-     "unrealized_plpc": 0.06003
+     "market_value": 3110.87,
+     "unrealized_plpc": 0.05906
     }
    ],
    "equity_history": [
@@ -283,12 +283,16 @@
     [
      1798678800,
      99653.94
+    ],
+    [
+     1798765200,
+     98850.58
     ]
    ]
   },
   "SE": {
    "equity": 95021.36,
-   "last_equity": 95452.04,
+   "last_equity": 95021.36,
    "cash": 19368.18,
    "positions": [
     {
@@ -556,15 +560,15 @@
     [
      1798678800,
      95452.04
+    ],
+    [
+     1798765200,
+     95021.36
     ]
    ]
   }
  },
  "spy": [
-  [
-   "2026-09-28",
-   765.49
-  ],
   [
    "2026-09-29",
    764.38
